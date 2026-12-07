@@ -1,0 +1,6 @@
+{
+  "name": "دورك — الصبورة (Dorak Sabboura)",
+  "description": "النظام الذكي لتنظيم طوابير التكاسي وتجميع الركاب بين منطقة الصبورة ودمشق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
